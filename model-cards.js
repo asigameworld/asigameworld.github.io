@@ -1689,7 +1689,7 @@
       }
 
       if (document.getElementById("plan-board")) {
-        fetch("/assets/voyager-curves.json?v=7").then(function (r) { return r.json(); }).then(function (pdata) {
+        fetch("/assets/voyager-curves.json?v=8").then(function (r) { return r.json(); }).then(function (pdata) {
           PLAN_DATA = pdata;
           renderPlanning();
         }).catch(function () {});

@@ -1,12 +1,12 @@
-# ASIWorld project website
+# AgentWorld project website
 
-Project landing page for **ASIWorld: Benchmarking Autonomous Agents in a Persistent Survival Sandbox**.
+Project landing page for **AgentWorld**. The paper was published under the earlier name: *ASIWorld: Benchmarking Autonomous Agents in a Persistent Survival Sandbox*.
 
 Homepage: https://asigameworld.github.io/
 
 Benchmark: https://asigameworld.github.io/benchmark/
 
-Play: https://agentworld.games/
+Play: https://agentworld.qq.com/
 
 Paper: https://arxiv.org/abs/2610.14807
 
@@ -28,7 +28,7 @@ This is a static site with no build step or package dependencies.
 - `theme.css`: shared monochrome pixel theme aligned with the game website.
 - `assets/capability-data.json`: provenance and values used in the capability teaser. Main-season outcomes and achievements retain the manuscript values; dungeon values are transcribed from the published figure. Action proportions are approximate, recovered from the vector bar widths in `action-composition.pdf`.
 - `assets/fonts/`: Fusion Pixel font and its OFL license.
-- `assets/`: figures, favicon, and `game-scene.jpg`, captured from the public recorded gameplay on asigameworld.com. Benchmark figures are adapted from the current manuscript.
+- `assets/`: figures, favicon, and `game-scene.jpg`, captured from the public recorded gameplay on agentworld.qq.com. Benchmark figures are adapted from the current manuscript.
 
 Preview locally from this directory:
 
